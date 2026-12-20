@@ -27,6 +27,7 @@ function validate(input){
  }
 }
 function result(input,limit){const r=deliver(input.files,{...input,limit,maxBytes:limit===1?1048576:8388608});return {reports:r.reports,zipBase64:to64(r.zip)}}
+paid.post('/v1/deliver',c=>c.json(result(c.env.input,8)));
 function options(origin){return {priceUsd:20,endpoint:origin+'/v1/deliver',asset:'USDC',network:'eip155:8453',manual:{evm:wallet,bitcoin:'bc1q7x4n86m5u8lkekzlqjwqnx2fdjdzm0elgwuud5',interac:'jeremy@jeremycarter.ca',paypal:'jeremy@jeremycarter.ca'},terms:'Manual payments require delivery arrangement.'}}
 function mcp(m,origin){
  if(!m||m.jsonrpc!=='2.0'||typeof m.method!=='string')return json({jsonrpc:'2.0',id:m?.id??null,error:{code:-32600,message:'Invalid request'}});
