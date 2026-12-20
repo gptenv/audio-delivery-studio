@@ -1,0 +1,25 @@
+{
+  "name": "audio-delivery-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build:pages": "esbuild web/app.mjs --bundle --format=esm --outfile=web/app.bundle && esbuild entry.mjs --bundle --format=esm --platform=node --external:node:* --loader:.html=text --loader:.bundle=text --outfile=pages/_worker.js"
+  },
+  "dependencies": {
+    "@x402/core": "^2.30.0",
+    "@x402/evm": "^2.30.0",
+    "@x402/extensions": "^2.34.0",
+    "@x402/hono": "^2.30.0",
+    "fast-png": "^8.0.0",
+    "fflate": "^0.8.4",
+    "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.0",
+    "cf": "^1.2.0",
+    "esbuild": "^0.28.2",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "gptenv-media-capsule-v1",
+  "title": "Audio Delivery Studio synthetic tone",
+  "createdAt": "2026-12-20T19:54:51.432Z",
+  "carrier": "pngspeak",
+  "files": [
+    {
+      "path": "synthetic-tone.wav",
+      "bytes": 3244,
+      "sha256": "272da85f18583283e90598d2281f27d7829c6fa53c0eaa8967d67b90b0c3c382"
+    }
+  ],
+  "verification": "Each file hash is checked after LoaF decode; the complete LoaF text is checked after visual shard decode."
+}

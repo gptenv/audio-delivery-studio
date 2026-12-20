@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "audio-delivery-studio",
+  "version": "1.0.0",
+  "description": "Review WAV delivery batches.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/audio-delivery-studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Audio Delivery Studio",
+        "shortDescription": "Review WAV delivery",
+        "longDescription": "Analyze PCM WAV levels, split clips and export delivery labels.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review this WAV and prepare delivery clips.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

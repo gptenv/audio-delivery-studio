@@ -1,0 +1,6 @@
+node_modules
+dist/
+pages/_worker.js
+.env*
+.wrangler/
+web/app.bundle
